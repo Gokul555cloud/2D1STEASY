@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acoustic Aperture Workshop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+
+    <header>
+        <h1>🎵 ACOUSTIC APERTURE</h1>
+        <p>Workshop Silhouette Challenge</p>
+    </header>
+
+    <section class="hud">
+        <div>LEVEL <span id="level">1</span>/4</div>
+        <div>SCORE <span id="score">0</span></div>
+        <div>TIME <span id="timer">120</span>s</div>
+        <div>CAPTURED <span id="captured">0</span>/<span id="total">3</span></div>
+    </section>
+
+    <section class="meters">
+        <div class="meter">
+            <label>Pressure</label>
+            <div class="bar">
+                <div id="pressureBar"></div>
+            </div>
+            <span id="pressureText">0%</span>
+        </div>
+
+        <div class="meter">
+            <label>String Tension</label>
+            <div class="bar">
+                <div id="tensionBar"></div>
+            </div>
+            <span id="tensionText">0%</span>
+        </div>
+
+        <div class="meter">
+            <label>Focus</label>
+            <div class="bar">
+                <div id="focusBar"></div>
+            </div>
+            <span id="focusText">0%</span>
+        </div>
+    </section>
+
+    <div class="canvas-wrapper">
+        <canvas id="gameCanvas" width="900" height="500"></canvas>
+
+        <div id="message" class="message">
+            <h2>Acoustic Aperture Workshop</h2>
+            <p>Capture all silhouettes before the light fades!</p>
+            <button id="startBtn">START GAME</button>
+        </div>
+    </div>
+
+    <section class="controls">
+        <p>⌨️ Arrow Keys / WASD – Move</p>
+        <p>E – Interact</p>
+        <p>SPACE – Adjust Shutter</p>
+        <p>F – Capture Silhouette</p>
+    </section>
+
+    <section class="mobile-controls">
+        <div class="direction-controls">
+            <button data-key="ArrowUp">▲</button>
+            <div>
+                <button data-key="ArrowLeft">◀</button>
+                <button data-key="ArrowDown">▼</button>
+                <button data-key="ArrowRight">▶</button>
+            </div>
+        </div>
+        <div class="action-controls">
+            <button data-key="e">E</button>
+            <button data-key=" ">SHUTTER</button>
+            <button data-key="f">CAPTURE</button>
+        </div>
+    </section>
+
+    <footer>
+        <button id="restartBtn">RESTART GAME</button>
+    </footer>
+
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
